@@ -1,0 +1,28 @@
+PASTA DE DOWNLOADS
+==================
+
+Coloque nesta pasta os instaladores que serão distribuídos pelo Hub.
+
+Exemplos:
+
+downloads/
+  sistema-financeiro.exe
+  suporte-remoto.msi
+  ferramenta-portatil.zip
+
+Depois, abra o arquivo app.js e adicione o campo "download" somente na
+ferramenta que precisa ser instalada:
+
+download: {
+  file: "downloads/sistema-financeiro.exe",
+  version: "1.0.0",
+  platform: "Windows"
+}
+
+Ferramentas sem esse campo continuarão funcionando normalmente e não
+mostrarão o botão de download.
+
+IMPORTANTE
+----------
+Para o arquivo ser acessível em outros computadores, ele precisa fazer
+parte da pasta publicada no servidor junto com os outros arquivos do site.
